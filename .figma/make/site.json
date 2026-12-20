@@ -1,0 +1,10 @@
+{
+  "description": "Explore Kayobola Ezekiel’s graphic design and brand identity portfolio, browse project galleries, read client reviews, and get in touch to start a project.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
